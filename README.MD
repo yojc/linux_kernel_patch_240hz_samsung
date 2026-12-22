@@ -19,7 +19,8 @@ However, the patch dates back to 2023, and it can't be applied to the current ke
 All credit for the patch goes for Robert Swiecki and Harry Wentland. The original, unmodified patch is provided as a `original_0001-drm-edid-Add-EDID-quirk-for-a-240Hz-Samsung-monitor.patch` file, for reference purposes. It should work fine for pre-6.16 kernels IIRC.
 
 > [!WARNING]
-> I tested the revised patch on 6.18.0-1 kernel. It might not work on other kernel versions.
+> I tested the current revised patch on 7.14.0-1 kernel. It might not work on other kernel versions.
+> I've attached older patches which might work on some older kernels.
 
 > [!NOTE]
 > The provided link also suggests [using a custom EDID](https://gitlab.freedesktop.org/drm/amd/-/issues/1442#note_1017689), as a workaround which doesn't require compiling a patched kernel. However, while it does fix the issue, it also completely disables Freesync / Adaptive Sync for the monitor.
